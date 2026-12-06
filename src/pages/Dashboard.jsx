@@ -72,7 +72,7 @@ function Dashboard() {
     <div className="min-h-screen bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 px-4 py-8">
       <div className="max-w-2xl mx-auto">
 
-        {/* upore header: logo, naam, logout */}
+        {/* upore header: logo, naam, Profile ar Logout button */}
         <div className="flex items-center justify-between mb-6">
           <div className="flex items-center gap-3">
             <div className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center text-2xl">
@@ -83,10 +83,16 @@ function Dashboard() {
               <p className="text-indigo-200 text-sm">{user?.email}</p>
             </div>
           </div>
-          <button onClick={handleLogout}
-            className="bg-white/10 hover:bg-white/20 text-white px-4 py-2 rounded-lg text-sm transition">
-            Logout
-          </button>
+          <div className="flex gap-2">
+            <button onClick={() => navigate("/profile")}
+              className="bg-white/10 hover:bg-white/20 text-white px-4 py-2 rounded-lg text-sm transition">
+              Profile
+            </button>
+            <button onClick={handleLogout}
+              className="bg-white/10 hover:bg-white/20 text-white px-4 py-2 rounded-lg text-sm transition">
+              Logout
+            </button>
+          </div>
         </div>
 
         {/* majhkhane white card */}
