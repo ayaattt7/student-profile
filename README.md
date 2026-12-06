@@ -1,19 +1,16 @@
-# React + Vite
+# Student Profile Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A student task manager built with React, Vite, Tailwind CSS, Firebase Authentication and Firestore.
 
-Currently, two official plugins are available:
+Live Link: https://student-profile-inky.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Register and Login with Firebase Authentication
+- Custom email rule: only @gmail.com emails can register
+- Form validation with controlled inputs
+- Tasks saved in Firestore, private to each user
+- Add and delete tasks, Logout
 
-## React Compiler
-
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
-
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run locally
+npm install
+npm run dev
